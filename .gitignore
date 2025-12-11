@@ -1,0 +1,13 @@
+# Ignore the virtual environment folder
+.venv/
+venv/
+env/
+
+# Ignore compiled python files (junk)
+__pycache__/
+*.pyc
+
+# Ignore environment variables (sensitive passwords/keys)
+.env
+
+alisto_project/backend/models/roberta_model/
